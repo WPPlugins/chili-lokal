@@ -1,0 +1,25 @@
+.chili-admin .chili-ver{font-size:12px;font-weight:400;color:#888;margin-left:6px}
+.chili-admin .chili-actions{margin:16px 0}
+.chili-admin .chili-muted{color:#646970}
+.chili-admin .chili-del{color:#b32d2e}
+.chili-admin .chili-box{background:#fff;border:1px solid #dcdcde;border-radius:12px;padding:4px 18px 14px;margin:16px 0;max-width:900px}
+.chili-admin .chili-box h3{margin-top:14px}
+.chili-admin .chili-legal p{max-width:760px}
+.chili-admin .chili-switch{margin:14px 0 0;padding:8px 12px;background:#fff;border:1px solid #dcdcde;border-radius:8px;display:inline-block}
+.chili-admin .chili-switch a{margin-left:8px}
+.chili-admin .chili-switch .current{font-weight:700;color:#1d2327;text-decoration:none}
+.chili-admin .chili-hours{border-collapse:collapse;margin:8px 0}
+.chili-admin .chili-hours th{text-align:left;vertical-align:top;padding:10px 24px 10px 0;width:110px}
+.chili-admin .chili-hours td{padding:6px 0;vertical-align:top}
+.chili-admin .chili-slot{display:flex;align-items:center;gap:6px;margin:0 0 6px}
+.chili-admin .chili-rep td{vertical-align:top}
+.chili-admin .chili-rep input[type=text],.chili-admin .chili-rep input[type=url]{width:100%}
+.chili-admin .chili-days label{display:inline-block;margin-right:8px;white-space:nowrap}
+.chili-admin .chili-link{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.chili-admin .chili-link input{flex:1 1 420px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
+.chili-admin .chili-codes code{display:inline-block;margin:2px 0}
+.chili-admin .chili-thumb{max-width:120px;max-height:70px;display:block;border-radius:4px}
+.chili-admin .chili-bars{display:flex;align-items:flex-end;gap:2px;height:90px;margin:10px 0;border-bottom:1px solid #dcdcde}
+.chili-admin .chili-bars span{flex:1 1 0;background:#2271b1;min-height:1px;border-radius:2px 2px 0 0}
+.chili-admin .chili-subnav{margin:14px 0 4px}
+.chili-admin .chili-locked{opacity:.65}
